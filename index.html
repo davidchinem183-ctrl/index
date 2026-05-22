@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Dashboard UI</title>
+
+  <!-- FONT AWESOME -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+   <link rel="stylesheet" href="sty.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+
+    <!-- SEARCH -->
+    <div class="search-box">
+
+      <i class="fa-solid fa-magnifying-glass"></i>
+
+      <input
+        type="text"
+        placeholder="Search or type a command"
+      >
+
+      <span class="shortcut">⌘ F</span>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="topbar-right">
+
+      <!-- CREATE BUTTON -->
+      <button class="create-btn">
+        <i class="fa-solid fa-plus"></i>
+        Create
+      </button>
+
+      <!-- ICON -->
+      <div class="icon">
+        <i class="fa-regular fa-message"></i>
+      </div>
+
+      <!-- ICON -->
+      <div class="icon">
+        <i class="fa-regular fa-bell"></i>
+      </div>
+
+      <!-- PROFILE -->
+      <div class="profile">
+        <img src="profile.jpg" alt="profile">
+      </div>
+
+    </div>
+
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <div class="main-content">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <!-- LOGO -->
+      <div class="logo">
+        <i class="fa-solid fa-cube"></i>
+      </div>
+
+      <!-- MENU -->
+      <nav class="menu">
+
+        <a href="#" class="menu-item">
+          <i class="fa-solid fa-house"></i> <span>Home</span>
+        </a>
+
+        <!-- PRODUCTS -->
+        <div class="dropdown">
+
+          <div class="menu-item">
+
+            <div class="menu-left">
+              <i class="fa-regular fa-gem"></i>
+              <span>Products</span>
+            </div>
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+          </div>
+
+        </div>
+
+        <!-- CUSTOMERS -->
+        <div class="dropdown active">
+
+          <div class="menu-item">
+
+            <div class="menu-left">
+              <i class="fa-solid fa-users"></i>
+              <span>Customers</span>
+            </div>
+
+            <i class="fa-solid fa-chevron-up"></i>
+
+          </div>
+
+          <!-- SUBMENU -->
+          <div class="submenu">
+
+            <a href="#">Overview</a>
+
+            <a href="#" class="active-link">
+              Customer List
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- SHOP -->
+        <a href="#" class="menu-item">
+
+          <div class="menu-left">
+            <i class="fa-solid fa-shop"></i>
+            <span>Shop</span>
+          </div>
+
+        </a>
+
+        <!-- INCOME -->
+        <div class="dropdown">
+
+          <div class="menu-item">
+
+            <div class="menu-left">
+              <i class="fa-solid fa-chart-line"></i>
+              <span>Income</span>
+            </div>
+
+            <i class="fa-solid fa-chevron-down"></i>
+
+          </div>
+
+        </div>
+
+        <!-- PROMOTE -->
+        <a href="#" class="menu-item">
+
+          <div class="menu-left">
+            <i class="fa-solid fa-bullhorn"></i>
+            <span>Promote</span>
+          </div>
+
+        </a>
+
+      </nav>
+
+      <!-- SIDEBAR BOTTOM -->
+      <div class="sidebar-bottom">
+
+        <!-- HELP -->
+        <div class="help-box">
+
+          <div class="help-left">
+            <i class="fa-regular fa-circle-question"></i>
+            <span>Help & getting started</span>
+          </div>
+
+          <div class="badge">
+            8
+          </div>
+
+        </div>
+
+        <!-- THEME -->
+        <div class="theme-toggle">
+
+          <button class="theme-btn active-btn">
+            <i class="fa-regular fa-sun"></i>
+            Light
+          </button>
+
+          <button class="theme-btn">
+            <i class="fa-regular fa-moon"></i>
+            Dark
+          </button>
+
+        </div>
+
+      </div>
+
+    </aside>
+
+    <!-- USER PANEL -->
+    <section class="user-panel">
+
+      <!-- HEADER -->
+      <div class="panel-header">
+
+        <input type="checkbox">
+
+        <span>Name</span>
+
+      </div>
+
+      <!-- USER LIST -->
+      <div class="user-list">
+
+        <!-- USER -->
+        <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg" alt="user">
+
+          <div class="user-info">
+            <h4>Chelsie Haley</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+        <!-- ACTIVE USER -->
+        <div class="user-item active">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg"alt="user">
+
+          <div class="user-info">
+            <h4>Chelsie Haley</h4>
+            <p>@username</p>
+          </div>
+
+          <i class="fa-solid fa-chevron-right"></i>
+
+        </div>
+
+        <!-- USER -->
+        <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg"alt="user">
+
+          <div class="user-info">
+            <h4>Orion Luettgen</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+        <!-- USER -->
+        <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg" alt="user">
+
+          <div class="user-info">
+            <h4>Brown Beatty</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+                <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg" alt="user">
+
+          <div class="user-info">
+            <h4>Brown Beatty</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+                <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg"alt="user">
+
+          <div class="user-info">
+            <h4>Brown Beatty</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+                <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg"alt="user">
+
+          <div class="user-info">
+            <h4>Brown Beatty</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+                <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg"alt="user">
+
+          <div class="user-info">
+            <h4>Brown Beatty</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+           <div class="user-item">
+
+          <input type="checkbox">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg" alt="user">
+
+          <div class="user-info">
+            <h4>Brown Beatty</h4>
+            <p>@username</p>
+          </div>
+
+        </div>
+
+        
+
+
+
+      </div>
+
+    </section>
+
+    <!-- RIGHT PANEL -->
+    <section class="right-panel">
+
+      <!-- PROFILE HEADER -->
+      <div class="profile-header">
+
+        <div class="profile-info">
+
+          <img class="imgs" src="./Profile User free icons designed by Freepik.jpg" alt="profile">
+
+          <div class="profile-text">
+            <h3>Chelsie Haley</h3>
+            <p>@chelseahely</p>
+          </div>
+
+        </div>
+
+        <!-- ACTIONS -->
+        <div class="profile-actions">
+
+          <button class="follow-btn">
+            Follow
+          </button>
+
+          <button class="message-btn">
+            Message
+          </button>
+
+        </div>
+
+      </div>
+
+      <!-- NOTE SECTION -->
+      <div class="note-section">
+
+        <div class="note-top">
+          <span>Private note</span>
+        </div>
+
+        <!-- TOOLS -->
+        <div class="editor-tools">
+
+          <i class="fa-solid fa-bold"></i>
+          <i class="fa-solid fa-italic"></i>
+          <i class="fa-solid fa-underline"></i>
+          <i class="fa-solid fa-link"></i>
+
+        </div>
+
+        <!-- TEXTAREA -->
+        <textarea></textarea>
+
+      </div>
+
+      <!-- CONTACTS -->
+      <div class="contact-list">
+
+        <div class="contact-item">
+          <i class="fa-regular fa-envelope"></i>
+          <span>fahey.designer@robot.co</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-brands fa-twitter"></i>
+          <span>Twitter</span>
+        </div>
+
+        <div class="contact-item">
+          <i class="fa-solid fa-globe"></i>
+          <span>robot.co</span>
+        </div>
+
+      </div>
+
+      <!-- PRODUCT TABLE -->
+      <div class="product-table">
+
+        <!-- HEADER -->
+        <div class="table-header">
+
+          <span>Product</span>
+          <span>Price</span>
+          <span>Date</span>
+
+        </div>
+
+        <!-- ROW -->
+        <div class="table-row">
+
+          <div class="product-info">
+
+            <img src="./pngegg.png" alt="product">
+
+            <div>
+              <h4>Product title</h4>
+              <p>url.to/product-link</p>
+            </div>
+
+          </div>
+
+          <span class="price green">$64.00</span>
+
+          <span>Apr 9, 2021</span>
+
+        </div>
+
+        <!-- ROW -->
+        <div class="table-row">
+
+          <div class="product-info">
+
+            <img src="./pngegg.png" alt="product">
+
+            <div>
+              <h4>Product title</h4>
+              <p>url.to/product-link</p>
+            </div>
+
+          </div>
+
+          <span class="price yellow">$64.00</span>
+
+          <span>Apr 9, 2021</span>
+
+        </div>
+
+        <!-- ROW -->
+        <div class="table-row">
+
+          <div class="product-info">
+
+            <img src="./pngegg.png" alt="product">
+
+            <div>
+              <h4>Product title</h4>
+              <p>url.to/product-link</p>
+            </div>
+
+          </div>
+
+          <span class="price green">$64.00</span>
+
+          <span>Apr 9, 2021</span>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </div>
+
+</div>
+
+</body>
+</html>
